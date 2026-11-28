@@ -3,6 +3,7 @@
 ระบบเฝ้าระวังการใช้พลังงานไฟฟ้าในห้องเรียนแบบ real-time ตรวจจับ **Energy Waste** (เปิดไฟ/แอร์ทิ้งไว้ทั้งที่ไม่มีคนอยู่) จากค่ากระแสไฟและเซนเซอร์ตรวจจับการเคลื่อนไหว แล้วแจ้งเตือนผ่าน Dashboard เสียง และ LINE พร้อมประเมินค่าไฟและคาร์บอนที่สูญเสียไป
 
 > **Fork จาก:** [KIDO-SHUSIO/KMITL-SMART-GRID](https://github.com/KIDO-SHUSIO/KMITL-SMART-GRID) · **เว็บต้นฉบับ:** <https://kido-shusio.github.io/KMITL-SMART-GRID/>
+> 
 > **APP Downlod:** <https://shorturl.asia/9jj1h9>
 >
 > พัฒนาเพื่อโรงเรียนพระปฐมวิทยาลัย ร่วมกับ สจล. (King Mongkut's Institute of Technology Ladkrabang)
