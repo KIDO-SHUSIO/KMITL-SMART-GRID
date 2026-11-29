@@ -4,7 +4,7 @@
 
 > **Fork จาก:** [KIDO-SHUSIO/KMITL-SMART-GRID](https://github.com/KIDO-SHUSIO/KMITL-SMART-GRID) · **เว็บต้นฉบับ:** <https://kido-shusio.github.io/KMITL-SMART-GRID/>
 > 
-> **APP Downlod:** <https://shorturl.asia/9jj1h9>
+> **APP Downlod:** <https://shorturl.asia/9jj1h9> (APK File Android Only)
 >
 > พัฒนาเพื่อโรงเรียนพระปฐมวิทยาลัย ร่วมกับ สจล. (King Mongkut's Institute of Technology Ladkrabang)
 
